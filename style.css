@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000; /* Instagram black */
+}
+
+/* Chat Container */
+.chat-container {
+    width: 360px;
+    height: 550px;
+    background: #000;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #262626;
+}
+
+/* Header */
+.chat-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    background: #000;
+    color: #fff;
+    border-bottom: 1px solid #262626;
+}
+
+.chat-header img {
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.chat-header h4 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.chat-header span {
+    font-size: 11px;
+    color: #8e8e8e;
+}
+
+/* Messages Area */
+.chat-messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background: #000;
+}
+
+/* Message Bubble */
+.message {
+    max-width: 70%;
+    padding: 9px 14px;
+    margin-bottom: 10px;
+    border-radius: 18px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Received Message */
+.received {
+    background: #262626;
+    color: #fff;
+    align-self: flex-start;
+}
+
+/* Sent Message */
+.sent {
+    background: #3797f0; /* Instagram blue */
+    color: #fff;
+    align-self: flex-end;
+    margin-left: auto;
+}
+
+/* Input Area */
+.chat-input {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-top: 1px solid #262626;
+    background: #000;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 9px 14px;
+    border-radius: 20px;
+    border: 1px solid #262626;
+    background: #121212;
+    color: #fff;
+    outline: none;
+}
+
+.chat-input input::placeholder {
+    color: #8e8e8e;
+}
+
+.chat-input button {
+    margin-left: 8px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 20px;
+    background: #3797f0;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
